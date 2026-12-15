@@ -1,0 +1,12 @@
+2026-12-14 08:02:11 INFO [AuthService] User login succeeded for user=j.fernandes ip=10.14.22.19
+2026-12-14 08:05:43 WARN [DiskMonitor] Volume C:\ usage reached 84.5% (threshold=80%)
+2026-12-14 08:09:12 ERROR [VPN-Gateway] IKEv2 tunnel negotiation timeout peer=198.51.100.42 code=ERR_IKE_TIMEOUT
+2026-12-14 08:11:05 ERROR [ActiveDirectory] Account locked out after 5 failed attempts user=m.almansoor dc=DC-AUH-01
+2026-12-14 08:12:40 ERROR [VPN-Gateway] IKEv2 tunnel negotiation timeout peer=198.51.100.42 code=ERR_IKE_TIMEOUT
+2026-12-14 08:15:19 WARN [PrintSpooler] Queue HP-Floor3-LJ stalled for 185s; restarting spooler recommended
+2026-12-14 08:17:02 ERROR [MailRelay] SMTP TLS handshake failed host=smtp.office365.com port=587 code=ERR_TLS_HANDSHAKE
+2026-12-14 08:19:45 ERROR [ActiveDirectory] Account locked out after 5 failed attempts user=k.nasser dc=DC-AUH-01
+2026-12-14 08:21:11 CRITICAL [DBPool] Connection pool exhausted active=50/50 waiting=14 service=helpdesk-api
+2026-12-14 08:23:08 INFO [VPN-Gateway] Tunnel re-established peer=198.51.100.42 latency_ms=28
+2026-12-14 08:25:30 ERROR [VPN-Gateway] IKEv2 tunnel negotiation timeout peer=198.51.100.42 code=ERR_IKE_TIMEOUT
+2026-12-14 08:28:14 WARN [DiskMonitor] Volume C:\ usage reached 85.1% (threshold=80%)
